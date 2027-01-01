@@ -3,6 +3,8 @@
 I used MS SQL Server (SSMS) to dig into 2.44 million rows of 2023 Indian mandi price data from NITI Aayog's NDAP portal (Dataset #6123). Mainly wanted to see price trends, sudden jumps, missing markets, and how messy the raw data actually is.
 Data covers Jan 1 to Nov 17, 2023 (Nov is partial). It has 2,443,213 rows across 30 states, 296 commodities, and 2,428 market names (2,455 if you count unique State-District-Market combos). All prices are in ₹ per quintal (100 kg).
 
+![dashboard_preview.png](dashboard_preview.png)
+
 Source: https://ndap.niti.gov.in/dataset/6123?tab=data&filter_id=5807
 
 ## Files here
